@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T02:43:36.592Z",
+  "generatedAt": "2026-12-05T02:42:59.920Z",
   "collectorVersion": "1.1.0",
   "candidate": {
     "location": "Sri Lanka",
@@ -22,28 +22,28 @@
     {
       "name": "LaraJobs RSS",
       "url": "https://larajobs.com/feed",
-      "collectedAt": "2026-11-30T02:43:36.592Z",
-      "status": "ok",
-      "recordsFound": 7,
+      "collectedAt": "2026-12-05T02:42:59.920Z",
+      "status": "failed",
+      "recordsFound": 0,
       "added": 0,
       "updated": 0,
-      "closed": 1,
-      "durationMs": 26897,
+      "closed": 0,
+      "durationMs": 255,
       "held": 0,
       "skipped": 0,
       "rejected": 0,
-      "error": null
+      "error": "robots.txt does not permit fetching https://larajobs.com/feed"
     },
     {
       "name": "Laravel News",
       "url": "https://laravel-news.com/",
-      "collectedAt": "2026-11-30T02:43:36.592Z",
+      "collectedAt": "2026-12-05T02:42:59.920Z",
       "status": "ok",
       "recordsFound": 0,
       "added": 0,
       "updated": 0,
       "closed": 0,
-      "durationMs": 1964,
+      "durationMs": 2237,
       "held": 0,
       "skipped": 0,
       "rejected": 0,
@@ -52,13 +52,13 @@
     {
       "name": "Remotive",
       "url": "https://remotive.com/api/remote-jobs?category=software-dev",
-      "collectedAt": "2026-11-30T02:43:36.592Z",
+      "collectedAt": "2026-12-05T02:42:59.920Z",
       "status": "ok",
       "recordsFound": 0,
       "added": 0,
       "updated": 0,
       "closed": 0,
-      "durationMs": 261,
+      "durationMs": 95,
       "held": 0,
       "skipped": 16,
       "rejected": 0,
@@ -67,13 +67,13 @@
     {
       "name": "WeWorkRemotely",
       "url": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
-      "collectedAt": "2026-11-30T02:43:36.592Z",
+      "collectedAt": "2026-12-05T02:42:59.920Z",
       "status": "ok",
       "recordsFound": 1,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "closed": 0,
-      "durationMs": 628,
+      "durationMs": 274,
       "held": 0,
       "skipped": 24,
       "rejected": 0,
@@ -1245,9 +1245,9 @@
       "salaryMax": null,
       "salaryCurrency": null,
       "salaryPeriod": null,
-      "descriptionText": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior Magento Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior Magento Developer with: 3+ years of commercial experience with Magento/Adobe Creative Suite 3+ years of commercial experience with PHP &nbsp; You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents) Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls You work full-time remotely and deliver without supervision You onboard quickly and start shipping in your first weeks How it works Apply and complete your profile Verify your role Once approved, we match you with a project. Typical time to first project: 3 weeks Ready? Apply and join the Lemon.io community. NOT YOUR TECH STACK? We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&nbsp;React & Python, React & Golang, Golang, React & Java, React & Ruby, Ruby, PHP & Vue, Vue & Node.js, React & .NET, Android & iOS, iOS & Swift, Flutter & Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular & Node.js, Vue & .NET, Python & Vue, DevOps, MLOps, Data Science, Angular & PHP, Angular & .NET, Symfony & React, Symfony & Vue, Symfony & Angular, Python, Symfony & JavaScript & Next.js & TypeScript, Data Analysis, React & PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native & Node, React Native & React, React Native & Ruby, React Native & Python, WordPress, Android, Angular, Python & Node, React & Node.js, Node & TypeScript, Java & Spring, Svelte & Python, Svelte & Node.js, Svelte & TypeScript, Rust, Shopify & JavaScript, Vue & Nuxt, PHP & Laravel, UI/UX Design, Animation, Graphic Design, React & Node & React Native, .NET & C#, Electron, Scala, C++, Unreal Engine & C++, Python & LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you. We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire. We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa). To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
+      "descriptionText": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior Magento Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on your own. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior Magento Developer with: 3+ years of commercial experience with Magento/Adobe Creative Suite 3+ years of commercial experience with PHP &nbsp; You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents) Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls You work full-time remotely and deliver without supervision You onboard quickly and start shipping in your first weeks How it works Apply and complete your profile Verify your role Once approved, we match you with a project. Typical time to first project: 3 weeks Ready? Apply and join the Lemon.io community. NOT YOUR TECH STACK? We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&nbsp;React & Python, React & Golang, Golang, React & Java, React & Ruby, Ruby, PHP & Vue, Vue & Node.js, React & .NET, Android & iOS, iOS & Swift, Flutter & Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular & Node.js, Vue & .NET, Python & Vue, DevOps, MLOps, Data Science, Angular & PHP, Angular & .NET, Symfony & React, Symfony & Vue, Symfony & Angular, Python, Symfony & JavaScript & Next.js & TypeScript, Data Analysis, React & PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native & Node, React Native & React, React Native & Ruby, React Native & Python, WordPress, Android, Angular, Python & Node, React & Node.js, Node & TypeScript, Java & Spring, Svelte & Python, Svelte & Node.js, Svelte & TypeScript, Rust, Shopify & JavaScript, Vue & Nuxt, PHP & Laravel, UI/UX Design, Animation, Graphic Design, React & Node & React Native, .NET & C#, Electron, Scala, C++, Unreal Engine & C++, Python & LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you. We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire. We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa). To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
       "sourceId": "lemon-io-senior-magento-developer",
-      "descriptionHash": "bb853456c1c4d0864775",
+      "descriptionHash": "209805b2fa2aac473661",
       "applicationUrl": null,
       "countries": [],
       "regions": [
@@ -1269,8 +1269,8 @@
       "duplicateOfIds": [],
       "publishedAt": "2026-11-11T16:41:48.000Z",
       "firstSeenAt": "2026-11-30T02:43:36.592Z",
-      "lastSeenAt": "2026-11-30T02:43:36.592Z",
-      "status": "new",
+      "lastSeenAt": "2026-12-05T02:42:59.920Z",
+      "status": "active",
       "closedAt": null,
       "eligibility": "eligible",
       "sponsorship": "unknown",
@@ -1644,91 +1644,6 @@
       ]
     },
     {
-      "id": "3e78c6de3b04f250d3f4",
-      "source": "weworkremotely",
-      "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
-      "canonicalUrl": "https://weworkremotely.com/remote-jobs/humane-world-for-animals-web-designer-ecrm-1",
-      "title": "Web Designer, eCRM",
-      "company": "Humane World for Animals",
-      "location": "Anywhere in the World",
-      "workArrangement": "remote-worldwide",
-      "employmentType": null,
-      "seniority": "unknown",
-      "salary": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "descriptionText": "Headquarters: Humane World for Animals URL: https://humaneworld.org The general salary range for this full-time position is $80,000 – 115,000. Salary offers will be commensurate with experience, qualifications, skills, training and education. &nbsp; Humane World for Animals, a global leader in animal advocacy and protection, is seeking a Web Developer, eCRM to support Digital Marketing and other departments by providing front-end, global web development solutions for fundraising, advocacy engagement, and other strategic priorities — incorporating AI-assisted and agentic development tools to accelerate delivery while maintaining rigorous human oversight, quality, and security standards. &nbsp; Responsibilities: Collaborates regularly with Digital Marketing, Brand and Visuals, and IS teams to discuss project requirements and makes technical recommendations. Writes efficient code and maintains custom donation forms, advocacy forms, other webpages, and email templates. Incorporates best practices for user experience, accessibility, page speed optimization, and GDPR compliance implementation. Adheres to global regulations and standards, regional data compliance, and security compliance; Uses AI-assisted development tools and agentic coding assistants to accelerate coding, refactoring, debugging, testing, and documentation. Proactively identifies opportunities for AI-assisted and agent-built solutions and owns the ongoing maintenance, monitors their performance over time and updates or retires them as needed. Follows established guardrails and usage standards for AI tools and applies human-in-the-loop review to all AI-generated code and configurations, validating output for accuracy, security, accessibility, and brand/technical standards before deployment; Follows quality assurance procedures and troubleshoots technical issues affecting donation forms, advocacy forms, webpages, and email templates in Engaging Networks. Works closely with vendor partners; Works with the Information Security team to ensure that digital properties meet security standards, including managing script inventory, attestation, and other requirements for PCI compliance; Collaborates with the testing team to gather testing requirements and implement new features to run A/B and multivariate tests on forms; Creates and maintains clear and concise documentation of custom web development, support guides, and incident reports; Performs other duties as assigned.&nbsp; &nbsp; Qualifications and Requirements: Bachelor's degree in computer programming, web development, or related field, or equivalent work experience required;&nbsp; A minimum of four (4) years of experience in front-end web development and developing custom websites required; Demonstrated experience with Engaging Networks or other eCRMs; Proficient in HTML5, Sass and CSS, JavaScript, PHP, MySQL, GitHub, Engaging Networks modules, Webpack, Node, npm, core AWS services, and Mailgun. Familiar with Segment or other CDPs; Direct experience with AI coding assistants and agentic development tools such as Microsoft Copilot Studio, Claude Code, and GitHub Copilot; Knowledge of best practices for responsive, mobile-first web design, UX, accessibility, page speed optimization, browser support, and GDPR compliance; Familiar with cookie consent tools, preferably Iubenda, for configuring compliance settings; Experience building interactive data visualizations that translate campaigns into compelling stories for supporters to increase engagement; Excellent attention to detail when coding projects based on Adobe XD files or Figma; Understanding of digital marketing strategies for US and international audiences; Stays on top of AI trends in web development, including personalization and workflow automation, and their responsible application to fundraising and advocacy technology; Strong written and verbal communication skills; Must be able to multi-task in a fast-paced, collaborative environment to deliver high quality work on deadline. Familiarity with Jira and Confluence a plus; Data informed problem solver having experience with A/B testing platforms and Google Analytics; Proactive and ability to work both independently and as an effective team member in a team environment; Interest in animal protection issues preferred. &nbsp; This is a full-time remote position based in the United States.&nbsp;Candidates must be able to accomodate Eastern Time hours, as needed.&nbsp; &nbsp; Q ualified applicants will receive consideration for employment without regard to race, color, religion, sex, age, national origin, sexual orientation, gender identity, and disability, marital or parental status or protected veteran status.&nbsp; EOE &nbsp; To apply: https://weworkremotely.com/remote-jobs/humane-world-for-animals-web-designer-ecrm-1",
-      "sourceId": "humane-world-for-animals-web-designer-ecrm-1",
-      "descriptionHash": "dd0e2c4f3f3b23b63990",
-      "applicationUrl": null,
-      "countries": [
-        "US"
-      ],
-      "regions": [
-        "worldwide"
-      ],
-      "timezones": [],
-      "relocation": "unknown",
-      "tags": [
-        "php",
-        "mysql",
-        "aws"
-      ],
-      "contentFingerprint": "7cc3a53a637f32d9a88d",
-      "duplicateOfIds": [],
-      "publishedAt": "2026-10-02T17:39:45.000Z",
-      "firstSeenAt": "2026-10-18T02:50:05.032Z",
-      "lastSeenAt": "2026-10-20T02:51:53.156Z",
-      "status": "closed",
-      "closedAt": "2026-11-04T16:33:46.166Z",
-      "eligibility": "eligible",
-      "sponsorship": "unknown",
-      "score": 30,
-      "reasons": [
-        "Cloud experience is relevant",
-        "Remote work is mentioned"
-      ],
-      "concerns": [
-        "Laravel is not explicitly mentioned",
-        "Laravel/PHP is not central to this role"
-      ],
-      "scoreBreakdown": [
-        {
-          "factor": "Baseline",
-          "points": 10
-        },
-        {
-          "factor": "Cloud experience is relevant",
-          "points": 8
-        },
-        {
-          "factor": "Remote work is mentioned",
-          "points": 12
-        }
-      ],
-      "confidence": 85,
-      "confidenceBreakdown": [
-        {
-          "factor": "Eligibility is explicit in the posting",
-          "points": 35
-        },
-        {
-          "factor": "Location is stated",
-          "points": 20
-        },
-        {
-          "factor": "Posting has a substantive description",
-          "points": 20
-        },
-        {
-          "factor": "Technology tags are present",
-          "points": 10
-        }
-      ]
-    },
-    {
       "id": "95d10d769ba4b0cf9c61",
       "source": "weworkremotely",
       "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
@@ -1766,161 +1681,6 @@
       "lastSeenAt": "2026-11-11T02:43:00.131Z",
       "status": "closed",
       "closedAt": "2026-11-12T02:42:28.844Z",
-      "eligibility": "eligible",
-      "sponsorship": "unknown",
-      "score": 22,
-      "reasons": [
-        "Remote work is mentioned"
-      ],
-      "concerns": [
-        "Laravel is not explicitly mentioned",
-        "Laravel/PHP is not central to this role"
-      ],
-      "scoreBreakdown": [
-        {
-          "factor": "Baseline",
-          "points": 10
-        },
-        {
-          "factor": "Remote work is mentioned",
-          "points": 12
-        }
-      ],
-      "confidence": 85,
-      "confidenceBreakdown": [
-        {
-          "factor": "Eligibility is explicit in the posting",
-          "points": 35
-        },
-        {
-          "factor": "Location is stated",
-          "points": 20
-        },
-        {
-          "factor": "Posting has a substantive description",
-          "points": 20
-        },
-        {
-          "factor": "Technology tags are present",
-          "points": 10
-        }
-      ]
-    },
-    {
-      "id": "863cd36d973ec7bc7355",
-      "source": "weworkremotely",
-      "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
-      "canonicalUrl": "https://weworkremotely.com/remote-jobs/hr-plus-web-developer-fresh-graduate-welcome-wfh-policy-on-job-training",
-      "title": "Web Developer (Fresh graduate welcome, WFH policy, on-job-training)",
-      "company": "HR Plus",
-      "location": "Anywhere in the World",
-      "workArrangement": "remote-worldwide",
-      "employmentType": null,
-      "seniority": "unknown",
-      "salary": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "descriptionText": "Headquarters: Hong Kong, Hong Kong SAR, Hong Kong URL: http://hrplus.tech About the Role: Are you a talented and driven Web Developer looking to join a young and energetic team? Look no further! Our client, a fast-growing firm in the exciting field of web development, is seeking a skilled Web Developer to join their dynamic team. With a focus on innovation and growth, they offer a supportive and collaborative work environment where you can thrive. Here's what you can gain from this opportunity: Hands-on experience in web development for various companies in different settings. Down-to-earth, hands-on training from experienced seniors. A chance to join a rapidly growing industry and build a successful career in web development. Benefits: Competitive salary package based on skills and experience. Young and energetic work environment that fosters collaboration and innovation. 5-Day work week for a healthy work-life balance. Work From Home (WFH) option available one day per week. Responsibilities: Develop and implement web applications and system enhancements. Take ownership of web projects from development to production. Revamp the company's directory website to improve functionality and enhance search engine optimization (SEO) practices. Increase website capabilities, such as advanced searching features and adherence to industry standards. Requirements: 1 year or more of related experience preferred, fresh graduates are also welcomed. Strong knowledge and experience in PHP and WordPress, MySQL, HTML, CSS, and JavaScript. Knowledge of server-side programming and web server configuration/administration is advantageous. Experience in developing web systems, API integration, and data handling. Familiarity with Git/Gitlab is a plus. Experience in UX design is a valuable asset. Self-motivated, independent, highly responsible, and able to work under pressure. Personal data provided by job applicants will be used strictly in accordance with the employer's personal data policies. All information received will be kept in strict confidence and only for employment-related purposes. \"We are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability status, protected veteran status, or any other characteristic protected by law.\" To apply: https://weworkremotely.com/remote-jobs/hr-plus-web-developer-fresh-graduate-welcome-wfh-policy-on-job-training",
-      "sourceId": "hr-plus-web-developer-fresh-graduate-welcome-wfh-policy-on-job-training",
-      "descriptionHash": "5b372a92bd5164c0bd32",
-      "applicationUrl": null,
-      "countries": [],
-      "regions": [
-        "worldwide"
-      ],
-      "timezones": [],
-      "relocation": "unknown",
-      "tags": [
-        "php",
-        "mysql"
-      ],
-      "contentFingerprint": "3dc2e049fde4315fa744",
-      "duplicateOfIds": [],
-      "publishedAt": "2026-09-29T19:13:52.000Z",
-      "firstSeenAt": "2026-10-14T23:59:19.834Z",
-      "lastSeenAt": "2026-10-20T02:51:53.156Z",
-      "status": "closed",
-      "closedAt": "2026-11-04T16:33:46.166Z",
-      "eligibility": "eligible",
-      "sponsorship": "unknown",
-      "score": 22,
-      "reasons": [
-        "Remote work is mentioned"
-      ],
-      "concerns": [
-        "Laravel is not explicitly mentioned",
-        "Laravel/PHP is not central to this role"
-      ],
-      "scoreBreakdown": [
-        {
-          "factor": "Baseline",
-          "points": 10
-        },
-        {
-          "factor": "Remote work is mentioned",
-          "points": 12
-        }
-      ],
-      "confidence": 85,
-      "confidenceBreakdown": [
-        {
-          "factor": "Eligibility is explicit in the posting",
-          "points": 35
-        },
-        {
-          "factor": "Location is stated",
-          "points": 20
-        },
-        {
-          "factor": "Posting has a substantive description",
-          "points": 20
-        },
-        {
-          "factor": "Technology tags are present",
-          "points": 10
-        }
-      ]
-    },
-    {
-      "id": "7f4b4507007e29216fbb",
-      "source": "weworkremotely",
-      "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
-      "canonicalUrl": "https://weworkremotely.com/remote-jobs/wisevu-web-development-project-manager",
-      "title": "Web Development Project Manager",
-      "company": "Wisevu",
-      "location": "Anywhere in the World",
-      "workArrangement": "remote-worldwide",
-      "employmentType": null,
-      "seniority": "unknown",
-      "salary": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryCurrency": null,
-      "salaryPeriod": null,
-      "descriptionText": "Headquarters: Bosnia And Herzegovina URL: http://wisevu.com Description Wisevu™, along with our sister agencies Homevu™ and charitymarketing.com ™, has been providing industry-leading digital marketing services to medical practices, home service companies, and charities for over 17 years. Our multi-industry focus and diverse marketing approach create a dynamic and engaging work environment, supported by cutting-edge tools and collaboration with a highly skilled and experienced team of professionals. We are driven by a mission to harness our collective online marketing wisdom to help organizations that contribute to the betterment of our communities achieve their organizational objectives. Learn more at wisevu.com. Responsibilities Manage multiple website development projects from kickoff through launch, ensuring projects are delivered on time, within scope, and within budget. Coordinate cross-functional teams, including WordPress developers, designers, SEO specialists, copywriters, and QA, to ensure smooth project execution. Define project scope, priorities, timelines, deliverables, and resource allocation. Serve as the primary point of contact for clients by providing project updates, managing expectations, and resolving issues proactively. Review deliverables before client presentation to ensure quality, functionality, SEO best practices, accessibility, and alignment with project requirements. Identify project risks, remove blockers, and keep projects moving efficiently. Requirements Must-haves: Professional-level English proficiency (C1 or higher). Bachelor's degree in Computer Science, IT, Business, Management, Marketing, or a related field. A minimum of 1 year of experience managing WordPress website development projects within a digital marketing agency or web development agency. Strong understanding of the WordPress website development lifecycle, including discovery, design, development, QA, launch, and post-launch support. Experience managing multiple client projects simultaneously while meeting deadlines. Experience coordinating cross-functional teams, including developers, designers, SEO specialists, and content teams. Experience using project management tools such as Asana or similar. Nice-to-haves: Hands-on experience with WordPress, including basic site configuration and content management. Understanding of HTML, CSS, JavaScript, and PHP. Familiarity with website performance, Core Web Vitals, technical SEO, and accessibility best practices. Experience working with website builders such as Elementor, Divi, or Gutenberg. Project Management certification. Experience working in Agile/Scrum environments. Work-timings: Able to provide at least 7 hours of overlap with the 9 am-5 pm EST workday (Monday - Friday). Benefits What We Offer: Fully remote work with flexible working hours. Competitive salary, which will be negotiated during the interview based on competencies, skills, and experience. Annual salary review. Premium training programs and access to an internal knowledge base built across 17 years of hands-on experience. Professional equipment budget. Access to cutting-edge tools. Long-term and stable working relationship. Apply now and help us achieve exceptional digital marketing results—together! We kindly ask that you provide us with your resume in English. Wisevu Inc. 2026 © All the content in this job ad is the sole private property of Wisevu Inc. and shall not be used without written consent from Wisevu Inc. The content therein is protected by the Copyright Act of Canada and the Copyright Act of the United States of America. All Rights Reserved. To apply: https://weworkremotely.com/remote-jobs/wisevu-web-development-project-manager",
-      "sourceId": "wisevu-web-development-project-manager",
-      "descriptionHash": "a001f8ac1af8f722149d",
-      "applicationUrl": null,
-      "countries": [],
-      "regions": [
-        "worldwide"
-      ],
-      "timezones": [
-        "EST"
-      ],
-      "relocation": "unknown",
-      "tags": [
-        "php"
-      ],
-      "contentFingerprint": "ed37281a365096c40b8f",
-      "duplicateOfIds": [],
-      "publishedAt": "2026-09-28T22:12:45.000Z",
-      "firstSeenAt": "2026-10-10T02:56:21.343Z",
-      "lastSeenAt": "2026-10-20T02:51:53.156Z",
-      "status": "closed",
-      "closedAt": "2026-11-04T16:33:46.166Z",
       "eligibility": "eligible",
       "sponsorship": "unknown",
       "score": 22,
